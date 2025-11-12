@@ -1,0 +1,57 @@
+/* ---pricing --home n subscription */
+.pricing__wrap {
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 42px 40px 42px 44px;
+  height: 100%;
+}
+.price__heading {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.pricing__parag {
+  font-weight: 400;
+  font-size: 16px;
+  color: #999999;
+  margin-top: 15px;
+}
+
+.pricing__number {
+  font-size: 40px;
+  font-weight: 500;
+  color: #fff;
+  margin-top: 24px;
+}
+.pricing__number .pricing__duration {
+  color: #999999;
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 5px;
+}
+.plans__btn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.plans__btn .d__btn {
+  padding: 14px 6px;
+  width: 48%;
+}
+/*  --------------*/
+
+@media screen and (max-width: 768px) {
+  .pricing__wrap {
+    height: 95%;
+    margin-bottom: 10px;
+  }
+  .pricing__number {
+    font-size: 26px;
+    margin-top: 10px;
+  }
+  .plans__btn .d__btn {
+    padding: 10px 6px;
+  }
+}

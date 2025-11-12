@@ -1,0 +1,192 @@
+.movies__open__details .detail__description .show__episodes__heading {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+.show__episodes__dropdown {
+  margin-top: 20px;
+}
+.episodes__heading__total {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+}
+.show__episodes__dropdown .accordion-body {
+  background: #0f0f0f;
+  /* border-radius: 12px; */
+  /* margin-top: 12px; */
+}
+.show__episodes__dropdown .episodes__body {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-top: 1px solid #262626;
+  padding: 22px 0;
+  cursor: pointer;
+}
+.show__episodes__dropdown .episodes__body .episodes__detail {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.show__episodes__dropdown .episodes__body .first__wrap .episode__img {
+  box-sizing: border-box;
+  height: fit-content;
+  position: relative;
+}
+
+.show__episodes__dropdown
+  .episodes__body
+  .first__wrap
+  .episode__img
+  .episode__icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.show__episodes__dropdown .episodes__body .episode__icon i {
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 6px 6px;
+  border-radius: 100%;
+  font-size: 14px;
+}
+
+.show__episodes__dropdown
+  .episodes__body
+  .episode__content
+  .episode__title__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.swiper_arrows {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+}
+.show__episodes__dropdown .episodes__body .first__wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.show__episodes__dropdown .episodes__body .sec__wrap .episode__title__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.show__episodes__dropdown .episodes__body .first__wrap .episode__num {
+  color: #999999;
+  font-size: 16px;
+  font-weight: 600;
+}
+.show__episodes__dropdown .episodes__body .sec__wrap .episode__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+.show__episodes__dropdown .episodes__body .sec__wrap .episode__duration {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  color: #999999;
+  padding: 4px 8px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.show__episodes__dropdown .episodes__body .sec__wrap .episode__about {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 12px;
+}
+.swiper_arrows .swiper-pagination-bullets.swiper-pagination-horizontal {
+  width: 10%;
+}
+
+.swiper__arr {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+}
+.arrow__style {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 100px;
+  color: #999999;
+  padding: 6px 10px;
+}
+.episodes__heading {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+}
+.swiper__arr .swiper-pagination-bullets.swiper-pagination-horizontal {
+  width: 10%;
+}
+
+.show__episodes__dropdown .accordion-header {
+  background: #0f0f0f !important;
+}
+.show__episodes__dropdown .accordion-button {
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.show__episodes__dropdown .accordion-button.collapsed {
+  background: #0f0f0f !important;
+  color: #fff !important;
+}
+
+.show__episodes__dropdown .accordion-button::after {
+  background-image: none !important;
+  content: "\ea6c";
+  transform: rotate(90deg);
+  font-family: "remixicon" !important;
+  font-size: 16px;
+  color: #999999;
+  transition: transform 0.3s ease;
+  margin-left: auto;
+  background: #141414;
+  /* Black/15 */
+  border: 1px solid #262626;
+  border-radius: 100px;
+}
+
+.show__episodes__dropdown .accordion-button:not(.collapsed)::after {
+  transform: rotate(-90deg);
+}
+
+@media screen and (max-width: 768px) {
+  .show__episodes__dropdown .episodes__body .episode__about {
+    display: none;
+  }
+  .show__episodes__dropdown .episodes__body {
+    gap: 10px;
+    flex-direction: column;
+  }
+  .show__episodes__dropdown .episodes__body .first__wrap {
+    flex-direction: row-reverse;
+  }
+  .show__episodes__dropdown .episodes__body .sec__wrap .episode__title__wrap {
+    flex-direction: column-reverse;
+    align-items: start;
+  }
+  .show__episodes__dropdown .episodes__body .sec__wrap .episode__duration {
+    margin-top: 10px;
+  }
+  .show__episodes__dropdown .episodes__body .sec__wrap .episode__title {
+    margin-top: 10px;
+  }
+  .show__episodes__dropdown .accordion-body {
+    background: #262626;
+    margin-bottom: 20px;
+  }
+  .swiper__arr {
+    display: none;
+  }
+}

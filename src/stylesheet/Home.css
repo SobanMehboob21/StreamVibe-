@@ -1,0 +1,326 @@
+.hero {
+  /* background-image: url('../assest/homeBg.webp'); */
+  background-image: url("../assest/homeBg__logo__full.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+.Hero__content .heroImg__content {
+  text-align: center;
+}
+.Hero__content .heroImg__content .heroImg__content__heading {
+  color: #ffffff;
+  font-size: 58px;
+  font-weight: 700;
+}
+
+.Hero__content .heroImg__content .heroImg__content__paragraph {
+  color: #999999;
+  font-size: 16px;
+  font-weight: 400;
+  width: 70%;
+  margin: 0px auto 30px;
+  line-height: 24px;
+}
+
+.Hero__content .heroImg__content .heroImg__content__btn .heroImg__btn {
+  background: #e60000;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  padding: 14px 20px;
+  border: 1px solid transparent;
+}
+.Hero__content .heroImg__content .heroImg__content__btn .heroImg__btn:hover {
+}
+
+/*  */
+
+/*----------------------  */
+
+.streaming__devices__containers .streaming__devices__wrap {
+  background: linear-gradient(
+      221.52deg,
+      rgba(229, 0, 0, 0.5) -208.03%,
+      rgba(229, 0, 0, 0) 41.32%
+    ),
+    #0f0f0f;
+  /* Black/15 */
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 46px;
+  margin-bottom: 28px;
+}
+.streaming__devices__containers
+  .streaming__devices__wrap
+  .streaming__devices__icon__heading
+  img {
+  width: 50px;
+}
+.streaming__devices__containers
+  .streaming__devices__wrap
+  .streaming__devices__parag {
+  margin-top: 26px;
+  color: #999999;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.streaming__devices__containers
+  .streaming__devices__wrap
+  .streaming__devices__icon__heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.streaming__devices__containers
+  .streaming__devices__wrap
+  .streaming__devices__icon__heading
+  .device__name {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+}
+/*  */
+/*  */
+/* Remove accordion borders */
+.faq__accordian__Wrap {
+  position: relative; /* required for ::after to position */
+}
+.faq__accordian__Wrap::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(to right, #0f0f0f, #650909, #0f0f0f);
+}
+.accordion-item,
+.accordion-button {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important; /* optional */
+}
+
+/* Remove the focus border (blue glow) */
+.accordion-button:focus {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Remove the bottom border line after expanding */
+.accordion-button:not(.collapsed) {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.accordion-item:first-of-type > .accordion-header .accordion-button {
+  background: #141414;
+  border: 1px solid transparent;
+}
+
+/* Remove Bootstrap’s default arrow background image */
+.accordion-button::after {
+  background-image: none !important;
+}
+
+/* Collapsed state = + */
+.accordion-button.collapsed::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff; /* adjust for your theme */
+}
+
+/* Open state = - */
+.accordion-button:not(.collapsed)::after {
+  content: "-";
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+
+}
+.accordion-button:not(.collapsed)::after {
+
+  --bs-accordion-btn-icon-transform: rotate(0deg);
+
+}
+.faq__accordian__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.faq__num {
+  background: #1f1f1f;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  color: #fff;
+  padding: 10px 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.faq__title {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+}
+.accor__body {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 20px 5px 20px 76px;
+}
+/* ------ */
+.pricing__btn {
+  background: #0f0f0f;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 6px;
+  text-align: center;
+  /* margin-top: 30px; */
+  width: 80%;
+  float: right;
+}
+
+.pricing__btn .price__duration {
+  background: none;
+  border: 1px solid transparent;
+  color: #999999;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.pricing__btn .price__duration:hover {
+  background: #1f1f1f;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+/*  */
+.flex__heading__one {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.flex__heading__two {
+  text-align: end;
+}
+.flex__heading__three {
+  text-align: end;
+}
+
+/* --- */
+/*  --------------*/
+
+.mobile__content {
+  display: none;
+}
+.mobile__sd {
+  display: none;
+}
+@media screen and (max-width: 768px) {
+  .Hero__content .heroImg__content .heroImg__content__heading {
+    font-size: 36px;
+  }
+  .Hero__content .heroImg__content .heroImg__content__paragraph {
+    width: 100%;
+    font-size: 12px;
+    line-height: 16px;
+    margin-bottom: 18px;
+  }
+
+  .streaming__devices__containers
+    .streaming__devices__wrap
+    .streaming__devices__parag {
+    font-size: 13px;
+    margin-top: 15px;
+  }
+  .streaming__devices__containers .streaming__devices__wrap {
+    padding: 46px 20px 46px 26px;
+  }
+  .streaming__devices__containers
+    .streaming__devices__wrap
+    .streaming__devices__icon__heading {
+    gap: 10px;
+  }
+  .streaming__devices__containers
+    .streaming__devices__wrap
+    .streaming__devices__icon__heading
+    img {
+    width: 40px;
+  }
+  .streaming__devices__containers
+    .streaming__devices__wrap
+    .streaming__devices__icon__heading
+    .device__name {
+    font-size: 18px;
+  }
+  .pricing__btn {
+    width: 100%;
+  }
+  .pricing__btn .price__duration {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  .faq__accordation .d__btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .hero {
+    height: 50vh;
+  }
+  .header .header__logo {
+    width: 116px;
+  }
+  .Hero__content .heroImg__content .heroImg__content__heading {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .Hero__content .heroImg__content .heroImg__content__paragraph {
+    display: none;
+  }
+  .Hero__content .heroImg__content .mobile__content {
+    display: block;
+    color: #999999;
+    font-size: 12px;
+    font-weight: 400;
+    margin: 12px auto 16px;
+    line-height: 16px;
+  }
+  .desktop__sd {
+    display: none;
+  }
+  .mobile__sd {
+    display: block;
+  }
+  .streaming__devices__containers .streaming__devices__wrap {
+    padding: 24px 20px 32px 26px;
+  }
+  .flex__heading__two {
+    text-align: start;
+  }
+  .faq__num {
+    padding: 8px 8px;
+    font-size: 14px;
+  }
+  .faq__title {
+    font-size: 14px;
+  }
+  .accor__body {
+    font-size: 12px;
+    padding: 1px 16px 15px 0px;
+  }
+
+  .pricing__btn {
+    width: 50%;
+  }
+  .flex__heading__three {
+    text-align: start;
+  }
+  .pricing__btn .price__duration {
+  }
+}

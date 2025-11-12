@@ -1,0 +1,556 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  background-color: #141414;
+}
+a,
+span {
+  font-weight: 400;
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*  */
+
+.custom-container {
+  margin: 0 6vw;
+}
+.main__padding {
+  padding: 60px 0;
+}
+.main__margin__bottom__home {
+  margin-bottom: 60px;
+}
+.main__heading {
+  font-size: 38px;
+  font-weight: bold;
+  color: #ffffff;
+}
+.main__parag {
+  font-size: 14px;
+  font-weight: 400;
+  color: #999999;
+  margin-top: 10px;
+}
+.main__margin__bottom {
+  margin-bottom: 60px;
+}
+.main__margin__top__bottom {
+  margin: 40px 0 80px 0;
+}
+.movies__swiper__main__heading {
+  font-weight: 500;
+}
+.all__top__padding {
+  padding-top: 40px;
+}
+.no__padding{
+  padding-top: 0;
+}
+/* /* --  */
+cursor{
+  display:none;
+}
+/*  */
+
+.d__btn {
+  /* padding: 14px 28px; */
+  padding: 12px 16px;
+  background: #e60000;
+  border-radius: 8px;
+  color: #ffffff;
+  border: 1px solid transparent;
+  transition: 0.2s ease-out;
+  font-size: 14px;
+  font-weight: 400;
+}
+.d__btn:hover {
+  background: #141414;
+  border: 1px solid #262626;
+  transform: scale(1.1);
+}
+.p__btn {
+  background: #141414;
+  border: 1px solid #262626;
+  transition: 0.2s ease-out;
+}
+.p__btn:hover {
+  background: #e60000;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+/* -- */
+.common__heading {
+  padding: 80px 0 40px 0;
+}
+.common__heading .heading__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.movies__show__cards .heading__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.swiper__arrows {
+  background: #0f0f0f;
+  border: 1px solid #1f1f1f;
+  border-radius: 12px;
+  padding: 6px;
+  display: flex;
+}
+.swiper__arrows .swiper__arrow {
+  color: #fff;
+  background: #1a1a1a;
+  border: 1px solid #1f1f1f;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.swiper__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+}
+
+.swiper-pagination-bullet {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 3px;
+  background: #333333;
+  border-radius: 100px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  width: 15px;
+  background: #e60000;
+  border-radius: 100px;
+}
+
+.main__swiper__Wrap .swiper__card {
+  background: #1a1a1a;
+  padding: 16px;
+  border: 1px solid #262626;
+  border-radius: 12px;
+}
+.main__swiper__Wrap .swiper__card img {
+  background: linear-gradient(180deg, rgba(26, 26, 26, 0) 0%, #1a1a1a 101.79%);
+}
+.main__swiper__Wrap .swiper__card .swiper__card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+/* .extra__margin {
+  margin-top: 18px;
+} */
+
+.main__swiper__Wrap .swiper__card .swiper__card__body .card__type {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.main__swiper__Wrap
+  .swiper__card
+  .swiper__card__body
+  .card__btn
+  .card__navigation__btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+/*  */
+.movies__open__banner {
+  position: relative;
+}
+
+.movies__open .movies__open__banner .bannar__content__Wrapp {
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.movies__open
+  .movies__open__banner
+  .bannar__content__Wrapp
+  .bannar__movie__parag {
+  margin: 4px 0 20px 0;
+}
+.movies__open .bannar__btns .d__btn {
+  margin-right: 16px;
+  text-decoration: none;
+}
+.movies__open .bannar__btns .p__btn {
+  margin-right: 10px;
+  background: #0f0f0f;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+.moivies__bannar__wrapper {
+  position: relative;
+}
+
+.Movies__shows
+  .movies__swiper__bannar__wrapper
+  .swiper__bannar__content
+  .bannar__content__Wrapp {
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.Movies__shows
+  .movies__swiper__bannar__wrapper
+  .swiper__bannar__content
+  .bannar__content__Wrapp
+  .bannar__movie__parag {
+  width: 84%;
+  margin: 4px auto 12px;
+  line-height: 15px;
+}
+.Movies__shows
+  .movies__swiper__bannar__wrapper
+  .swiper__bannar__content
+  .bannar__content__Wrapp
+  .bannar__btns
+  .d__btn {
+  margin-right: 16px;
+  text-decoration: none;
+}
+
+.Movies__shows .swiper__bannar__content .bannar__btns .p__btn {
+  margin-right: 10px;
+  background: #0f0f0f;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 18px;
+  padding: 6px 11px;
+}
+
+/* .Movies__shows .swiper__bannar__content {
+
+} */
+.side__border {
+  border: 1px solid #262626;
+  padding: 42px 36px;
+  border-radius: 12px;
+}
+.main__margin__top {
+  margin-top: 40px;
+}
+.Movies__shows .swiper__bannar__content .swiper__arrows {
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 0%;
+  left: 0%;
+  width: 100%;
+  z-index: 100;
+  background: transparent;
+  border: none;
+}
+.Movies__shows .swiper__bannar__content .swiper__arrows .swiper__arrow {
+  background: #0f0f0f;
+  padding: 5px 10px;
+}
+
+/*  */
+.swiper1-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+}
+
+/*  */
+.bannar__btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heading__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.c__btn__end {
+  text-align: end;
+}
+@media screen and (max-width: 768px) {
+  .main__padding {
+    padding: 30px 0;
+  }
+  .main__heading {
+    font-size: 20px;
+  }
+  .main__margin__bottom__home {
+    margin-bottom: 30px;
+  }
+  .swiper__arrows {
+    padding: 5px 3px;
+  }
+  .swiper__arrows .swiper__arrow {
+    font-size: 12px;
+  }
+  .swiper-pagination-bullet {
+    width: 8px;
+    height: 2px;
+  }
+  .main__swiper__Wrap .swiper__card {
+    padding: 7px;
+  }
+  .main__swiper__Wrap .swiper__card .swiper__card__body {
+    margin-top: 10px;
+  }
+  .main__swiper__Wrap .swiper__card .swiper__card__body .card__type {
+    font-size: 14px;
+  }
+  .main__swiper__Wrap
+    .swiper__card
+    .swiper__card__body
+    .card__btn
+    .card__navigation__btn {
+    font-size: 14px;
+  }
+
+  .main__parag {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+  .pricing__wrap {
+    height: 95%;
+    margin-bottom: 10px;
+  }
+  .Movies__shows
+    .movies__swiper__bannar__wrapper
+    .swiper__bannar__content
+    .bannar__content__Wrapp
+    .bannar__btns
+    .d__btn {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .Movies__shows .swiper__bannar__content .bannar__btns .p__btn {
+    font-size: 15px;
+    padding: 4px 8px;
+  }
+  .top__ones {
+    padding: 2px;
+    font-size: 12px;
+  }
+  .movies__open .bannar__btns .d__btn {
+    font-size: 12px;
+    padding: 10px 11px;
+  }
+  .movies__open__details .detail__description .desctip__praag {
+    font-size: 14px;
+  }
+
+  /* .d__btn {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .main__heading {
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .main__parag {
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  .main__margin__top {
+    margin-top: 26px;
+  }
+  .main__margin__bottom {
+    margin-bottom: 40px;
+  }
+  .swiper__arrows {
+    padding: 6px;
+  }
+  .swiper-pagination-bullet {
+    width: 8px;
+    
+  }
+  .main__swiper__Wrap .swiper__card {
+    padding: 8px;
+  }
+  .main__swiper__Wrap .swiper__card .swiper__card__body .card__type {
+    font-size: 14px;
+  }
+  .main__swiper__Wrap
+    .swiper__card
+    .swiper__card__body
+    .card__btn
+    .card__navigation__btn {
+    font-size: 16px;
+  }
+  .streaming__devices__containers .streaming__devices__wrap {
+    padding: 24px;
+  } */
+
+  .d__btn {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .main__heading {
+    font-size: 18px;
+  }
+  .main__swiper__Wrap .swiper__card {
+    padding: 6px;
+  }
+
+  .Swiper__wrapper {
+    position: relative;
+  }
+
+  /* Hide arrows */
+  .swiper__arrow {
+    display: none;
+  }
+
+  /* Arrows container will hold the progress bar */
+  .swiper__arrows {
+    position: absolute;
+    bottom: -7%;
+    left: 40%;
+    /* width: 20%; */
+    z-index: 5;
+    padding: 8px 41px;
+    border: 1px solid transparent;
+    background: none;
+  }
+
+  /* Progressbar track */
+  .swiper__pagination.swiper-pagination-progressbar {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 84%;
+    height: 4px;
+    background: #333333;
+    border-radius: 4px;
+    z-index: -1; /* ✅ pushes track into the background */
+  }
+
+  /* Progress fill */
+  .swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+    background: #e50914;
+    border-radius: 4px;
+    transition: width 0.3s ease-in-out;
+  }
+  .pricing__wrap {
+    padding: 20px 30px 40px 30px;
+  }
+  .price__heading {
+    font-size: 18px;
+  }
+  .pricing__number {
+    font-size: 18px;
+  }
+  .pricing__number .pricing__duration {
+    font-size: 12px;
+  }
+
+  /*  */
+
+  .bannar__movie__parag {
+    display: none;
+  }
+
+  .Movies__shows
+    .movies__swiper__bannar__wrapper
+    .swiper__bannar__content
+    .bannar__content__Wrapp {
+    transform: translate(-50%, -5%);
+    bottom: 0%;
+  }
+  .swiper__bannar__content .swiper__arrows {
+    display: none;
+  }
+
+  .Movies__shows
+    .movies__swiper__bannar__wrapper
+    .swiper__bannar__content
+    .bannar__content__Wrapp
+    .bannar__btns {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-direction: column;
+  }
+  .main__margin__top__bottom {
+    margin: 20px 0 40px 0;
+  }
+  .side__border {
+    border: 1px solid transparent;
+    padding: 0;
+  }
+  .Movies__shows
+    .movies__swiper__bannar__wrapper
+    .swiper__bannar__content
+    .bannar__content__Wrapp
+    .bannar__btns
+    .d__btn {
+    width: 100%;
+    margin: 0;
+  }
+  .swiper__paginationR {
+    width: 100%; /* bullets style */
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------- */
+
+

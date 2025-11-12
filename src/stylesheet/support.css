@@ -1,0 +1,170 @@
+.support__wrap .support__descr .support__Title {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 48px;
+  line-height: 60px;
+  width: 70%;
+}
+.support__wrap .support__descr .support__parag {
+  font-weight: 400;
+  font-size: 16px;
+  color: #999999;
+  margin-top: 18px;
+  width: 72%;
+}
+.support__wrap .support__descr .support__descr__img {
+  margin-top: 40px;
+  width: 92%;
+}
+
+/*  */
+.support__wrap .support__form__border {
+  background: #0f0f0f;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 40px;
+}
+.support__wrap .input__fields {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+.support__wrap .support__labels__phone {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+.support__wrap .input__fields .support__labels {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+.support__wrap .input__fields .support__input__fields {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 16px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+}
+.support__wrap .input__fields .support__input__fields::placeholder {
+  color: #999999;
+}
+
+/*  */
+.support__wrap .submit__form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.support__wrap .submit__form .policy__text {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+/*  */
+.select__country {
+  display: flex;
+  justify-content: center; /* horizontally center button in col */
+  align-items: center; /* vertically center button in col */
+  height: 58%; /* make it take full col height */
+  position: relative; /* for absolute dropdown */
+}
+
+.dropdown-btn {
+  display: flex;
+  align-items: center; /* center flag and arrow vertically */
+  justify-content: center; /* center horizontally */
+  gap: 5px; /* space between flag and arrow */
+  width: 63px;
+  height: 53px;
+  background: #141414;
+  border: 1px solid #262626;
+  color: #999999;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0;
+}
+.dropdown-content {
+  position: absolute;
+  top: 50%; /* right below the button */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 120px; /* fixed dropdown width */
+  max-height: 200px; /* optional: scroll if too many flags */
+  overflow-y: auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.dropdown-item {
+  cursor: pointer;
+  padding: 5px;
+  text-align: center; /* center flag in item */
+}
+.dropdown-item:hover {
+  background: #f0f0f0;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+#text__area {
+  width: 100%; /* makes textarea fit its container */
+  height: 150px; /* fixed height, adjust as needed */
+  resize: none; /* disables manual resizing by the user */
+  padding: 10px; /* optional, for spacing inside */
+  box-sizing: border-box; /* ensures padding is included in width */
+}
+.support__wrap .submit__btn {
+  text-align: end;
+}
+.support__wrap .terms__Text {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+}
+@media screen and (max-width: 768px) {
+  .support__wrap .support__descr .support__Title {
+    font-size: 28px;
+    width: 100%;
+    line-height: 36px;
+  }
+  .support__wrap .support__descr .support__parag {
+    font-size: 14px;
+    width: 100%;
+    margin-top: 10px;
+  }
+  .support__wrap .support__descr .support__descr__img {
+    margin: 26px 0;
+    width: 100%;
+  }
+  .support__wrap .support__form__border {
+    padding: 24px;
+  }
+  .support__wrap .input__fields .support__input__fields {
+    padding: 16px 12px;
+  }
+  .support__wrap .input__fields {
+    margin-bottom: 20px;
+  }
+  .support__wrap .select__country {
+    height: 75%;
+  }
+  .support__wrap .submit__btn .d__btn {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
+

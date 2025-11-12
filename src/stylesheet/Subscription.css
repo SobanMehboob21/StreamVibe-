@@ -1,0 +1,112 @@
+.subscription .heading__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/*  */
+.table__head__Row {
+}
+.choose__plans__table
+  .plans__table__Wrap
+  .table__head__Row
+  .plans__table__head {
+  background: #0f0f0f;
+  border-left: 0.5px solid #262626;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  width: 0%;
+  padding: 16px 24px;
+}
+.choose__plans__table
+  .plans__table__Wrap
+  .table__head__Row
+  .plans__table__head__tag {
+  background: #e60000;
+  border-radius: 2px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 3px 6px;
+}
+.choose__plans__table .plans__table__Wrap .plans__table__data {
+  color: #999999;
+  border: 0.5px solid #262626;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px 22px;
+}
+ .sub__table__respo{
+  display: none;
+ }
+@media screen and (max-width: 768px) {
+  .choose__plans__table .plans__table__Wrap {
+    display: none;
+  }
+  .sub__table__respo{
+    display: block;
+  }
+  .table__tab {
+    display: flex;
+    align-items: center;
+    background: #0f0f0f;
+    padding: 10px 12x;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    justify-content: space-between;
+    padding: 10px !important;
+    border: solid 1px !important;
+  }
+  .table__tab li {
+    width: 30%;
+  }
+  .nav-tabs .nav-link {
+    color: #999999;
+    font-size: 14px;
+    font-weight: 400;
+    width: 100%;
+    border-radius: 5px !important;
+  }
+  .nav-tabs .nav-link:focus,
+  .nav-tabs .nav-link:hover {
+    color: #fff !important;
+    border: none !important;
+    background: #999999 !important;
+  }
+  .custom-tabs .nav-link.active {
+    background: #999999 !important;
+    color: #fff !important;
+    border-radius: 8px;
+  }
+
+  /*  */
+  .tab__body {
+    background: #0f0f0f;
+    border: 0.5px solid #262626;
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .tab__body .tab__first__line {
+    display: flex;
+    align-items: center;
+  }
+  .tab__body .tab__first__line .tab__wrap {
+    width: 50%;
+  }
+  .tab__body .tab__wrap .tab__content__heading {
+    color: #999999;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+  .tab__body .tab__wrap .tab__content__parag {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .tab__margin {
+    margin-bottom: 20px;
+  }
+}

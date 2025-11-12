@@ -1,0 +1,285 @@
+
+/* ----- */
+.show__episodes__wrap {
+  background: #1a1a1a;
+}
+.movies__open__details .detail__description {
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 30px;
+}
+.movies__open__details .detail__description .desctip__heading {
+  font-size: 14px;
+  font-weight: 500;
+  color: #999999;
+  margin-bottom: 10px;
+}
+.movies__open__details .detail__description .desctip__praag {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+/*  */
+.movies__open__details .movies__detail__cast .detail__cast__swiper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.movies__open__details .movies__detail__cast .swiper__arrows {
+  background: transparent;
+  border: none;
+}
+.movies__open__details .movies__detail__cast .swiper__arrows .swiper__arrow {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 100px;
+  color: #999999;
+  padding: 6px 10px;
+}
+.movies__open__details .movies__detail__cast .swiper__arrows .arrow__left {
+ 
+}
+
+.reviws .reviews___header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.reviws .reviews___header .review__btn .p__btn {
+  background: #141414;
+  border: 1px solid #262626;
+  padding: 14px 28px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.review__box {
+  background: #0f0f0f;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 40px;
+}
+.review__box__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.r__name {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+}
+.r__from {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+}
+.review__rating {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 51px;
+  padding: 4px 10px;
+  display: flex;
+  align-items: center;
+}
+
+.review__rating i {
+  color: #e60000;
+}
+.r__num {
+  color: #999999;
+  font-size: 13px;
+  font-weight: 400;
+  margin-left: 4px;
+}
+.review__content {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 24px;
+}
+.movies__open__details .swiper__arrows {
+  background: transparent;
+  border: none;
+}
+
+.movies__open__details .side__details {
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  border-radius: 10px;
+  padding: 25px 46px;
+}
+.movies__open__details .side__details .side__detail__content {
+  margin-bottom: 20px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__detail__heading {
+  color: #999999;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__detail__heading
+  i {
+  margin-right: 5px;
+}
+
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__detail__year {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__more__items
+  ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__more__items
+  ul
+  li {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .side__more__items
+  ul
+  li
+  a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.movies__open__details .side__details .side__detail__content .imdb__boxses {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .imdb__boxses
+  .side__detail__imdb__box {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 16px 30px 16px 16px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .imdb__boxses
+  .side__detail__imdb__box
+  .imdb__title {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .imdb__boxses
+  .side__detail__imdb__box
+  .imdb__rating {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .imdb__boxses
+  .side__detail__imdb__box
+  .imdb__rating
+  i {
+  color: #e60000;
+}
+.imdb__boxses .rating__num {
+  margin-left: 8px;
+}
+
+.movies__open__details .side__details .side__detail__content {
+}
+.movies__open__details .side__details .side__detail__content .managing__team {
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .managing__team
+  .team__image {
+  width: 50px;
+}
+
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .managing__team
+  .team__content
+  .team__name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+.movies__open__details
+  .side__details
+  .side__detail__content
+  .managing__team
+  .team__content
+  .team__place {
+  font-size: 14px;
+  font-weight: 500;
+  color: #999999;
+}
+@media screen and (max-width: 768px) {
+  .review__box {
+    padding: 20px 17px;
+  }
+  .r__name {
+    font-size: 14px;
+  }
+  .review__content {
+    font-size: 12px;
+    margin-top: 14px;
+  }
+  .review__rating {
+    padding: 2px 6px;
+  }
+  .reviws .reviews___header .review__btn .p__btn {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+}

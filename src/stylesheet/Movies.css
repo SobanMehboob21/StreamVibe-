@@ -1,0 +1,120 @@
+.detail__description {
+  margin-bottom: 26px;
+}
+.movies__show__cards {
+  position: relative;
+}
+.movies__show__cards .m__s__tag {
+  position: absolute;
+  top: 40px;
+  padding: 6px 16px;
+  background: #e60000;
+  border-radius: 8px;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+.top__ones {
+  font-size: 14px;
+  font-weight: 400;
+  padding: 4px 6px;
+  background: #e60000;
+  border-radius: 8px;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+.r__time {
+  text-align: center;
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 51px;
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 1px 10px 1px 7px;
+}
+.card__type__clock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 51px;
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 1px 10px 1px 7px;
+}
+.card__type__clock i {
+  font-size: 18px;
+}
+#card__center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star__rating {
+  display: flex;
+  align-items: center;
+  background: #141414;
+  border: 1px solid #262626;
+  border-radius: 51px;
+  color: #999999;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 5px 10px;
+}
+.star__rating .rating__numb {
+  margin-left: 6px;
+}
+
+/*  */
+.swiper_arro {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.swiper_arro .swiper-pagination-bullets.swiper-pagination-horizontal {
+  width:fit-content;
+}
+.swiper-pagination-fraction,
+.swiper-pagination-custom,
+.swiper-horizontal > .swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  text-align: center;
+}
+@media screen and (max-width: 768px) {
+  /* .card__type__clock {
+    font-size: 12px;
+  }
+  .card__type__clock i {
+    font-size: 16px;
+  } */
+  .card__type__clock {
+    font-size: 8px;
+    gap: 2px;
+    padding: 3px 3px 3px 3px;
+  }
+  .card__type__clock i {
+    font-size: 10px;
+  }
+  .swiper_arro {
+    display: none;
+  }
+  .movies__show__cards .m__s__tag {
+    display: none;
+  }
+  .star__rating {
+    font-size: 8px;
+    padding: 3px 3px;
+  }
+  .star__rating .rating__numb {
+    margin-left: 3px;
+  }
+  .r__time {
+    font-size: 10px;
+  }
+}
